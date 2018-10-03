@@ -1,1 +1,1 @@
-import pandas as pd
+Goal is to create a transition matrix ($M^t$) to jump from point x to y given the one step probability to jump p(x,y). 
